@@ -38,10 +38,5 @@ cd client
 npm install
 npm start
 
-📸 Screenshots
-<img width="1906" height="779" alt="image" src="https://github.com/user-attachments/assets/76d3bc30-a0f0-4f1e-b2a7-09c88c2e08da" />
-<img width="1874" height="901" alt="image" src="https://github.com/user-attachments/assets/dca678e6-f7ba-4732-80a9-495bb110d4af" />
-💻 Author
 
-👤 Devanshi Singh
 
