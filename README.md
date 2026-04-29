@@ -27,16 +27,14 @@ AI: OpenAI API / Custom Logic
 ## 🚀 Run Locally
 
 ### Backend
-```bash
-cd server
-npm install
-npm run dev
 
+cd server  
+npm install  
+npm run dev  
 
 ### Frontend
-cd client
-npm install
-npm start
 
-
+cd client  
+npm install  
+npm start  
 
